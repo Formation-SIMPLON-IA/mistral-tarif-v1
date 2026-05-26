@@ -1,0 +1,8 @@
+# mistral-tarif-v1 — requirements historiques (2024)
+# Versions figées pour reproductibilité
+# Python 3.11+
+
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.4.2

@@ -1,0 +1,33 @@
+{
+  "model_name": "mistral_tarif_v1",
+  "version": "1.0.0",
+  "trained_at": "2026-05-26T13:40:58+00:00",
+  "sklearn_version": "1.5.1",
+  "python_version": "3.12.12",
+  "random_state": 42,
+  "features": [
+    "season",
+    "year",
+    "month",
+    "hour",
+    "is_holiday",
+    "weekday",
+    "is_working_day",
+    "weather",
+    "temperature_norm",
+    "humidity_norm",
+    "windspeed_norm"
+  ],
+  "target": "total_rentals",
+  "metrics_test_split": {
+    "r2": 0.3859994212622867,
+    "mae": 104.97954256444902,
+    "rmse": 139.4366554624435
+  },
+  "notes": [
+    "D\u00e9marche 2024 \u2014 split simple, pas de CV, LinearRegression sans r\u00e9gularisation.",
+    "Encodage `season` ordinal 1-4 (anti-pattern \u2014 distance arbitraire entre saisons).",
+    "Pas d'encodage cyclique de hour/month (sous-capte la saisonnalit\u00e9).",
+    "In\u00e8s Tabet soup\u00e7onne la sous-performance sur pic printemps-\u00e9t\u00e9 2024-2025."
+  ]
+}
